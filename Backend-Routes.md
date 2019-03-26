@@ -20,5 +20,5 @@
     * DELETE /api/posts/:note_id/likes  unlike a note
 
 ## follows
-    *POST /api/posts/:note_id/likes like a note
-    *DELETE /api/posts/:note_id/likes  unlike a note
+    *POST /api/posts/:user_id/likes like a user
+    *DELETE /api/posts/:user_id/likes  unlike a user
