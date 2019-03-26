@@ -15,10 +15,10 @@
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
-| `audio_url`  | string | optional  | 
-| `image_url`  | string | optional  | 
+| `audio_url`  | string |  | 
+| `image_url`  | string |  | 
 | `author_id`  | string | not null, indexed |
-| `body` | string | optional | 
+| `body` | string | | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
