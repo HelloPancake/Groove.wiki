@@ -4,6 +4,8 @@
 
 ## Session
     * POST /api/session sign in user
+
+## Posts
     * GET /api/posts/:post_id returns specific post
     * POST /api/posts create post
     * PATCH /api/posts/:id edit post
