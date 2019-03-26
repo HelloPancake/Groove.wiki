@@ -22,7 +22,7 @@
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
-user_id references user
+user_id references users
 
 ## `notes` 
 | column name  | data type | details  | 
@@ -34,7 +34,7 @@ user_id references user
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
-user_id references user
+user_id references users
 
 parent_note_id references notes
 
@@ -43,13 +43,23 @@ parent_note_id references notes
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
 | `user_id`  | string | not null, indexed  |
-| `post_id` | integer | not null | 
+| `post_id` | integer | not null, indexed | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
-user_id references user
+user_id references users
 
 post_id references notes
 
+## `follows` 
+| column name  | data type | details  | 
+| ------------- | ------------- | ------------- | 
+| `id`   | integer  | not null, primary key |
+| `follower_id`  | string | not null, indexed  |
+| `followee_id` | integer | not null, indexed | 
+| `created_at`	  | datetime | not null |
+| `updated_at`	  | datetime | not null |
 
+follower_id references users
 
+followee_id references users
