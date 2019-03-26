@@ -7,9 +7,10 @@ Logged in users can post text/audio/images.
 Logged in users can edit authored posts
 ## 4. Dashboard Feed (03/30/2019, 2 days)
 Posts will be styled in a single column with infinite scroll functionality
-## 5. Likes/Follows (04/01/2019, 2 days)
+## 5. Likes (04/01/2019, 2 days)
 Logged in users can like or comment on post
 comment and like counter will be visible below posts
-## 6. Landing page styling (04/03/2019, 1 day)
+## 6. Follows (04/03/2019, 1 day)
+users can follow other users
 four tiered landing page with animations
 ## 7. Production README (04/04/2019, 0.5 days)
