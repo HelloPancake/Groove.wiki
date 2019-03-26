@@ -35,20 +35,21 @@ author_id references user
 | `updated_at`	  | datetime | not null |
 
 user_id references user
+
 parent_note_id references notes
 
 ## `likes` 
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
-| `liker_id`  | string | not null, indexed  |
-| `postliked_id` | integer | not null | 
+| `user_id`  | string | not null, indexed  |
+| `post_id` | integer | not null | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
-liker_id references user
+user_id references user
 
-postliked_id references notes
+post_id references notes
 
 
 
