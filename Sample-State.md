@@ -28,5 +28,12 @@
         body: '...',
       },
     },
+   errors: {
+       session: ["Invalid Password/Username"]
+          },
+
+   session: {
+        currentUserId: 4
+         }
   },
 ```
