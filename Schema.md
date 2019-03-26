@@ -21,7 +21,7 @@
 | `body` | string | optional | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
-
+author_id references user
 
 ## `notes` 
 | column name  | data type | details  | 
@@ -33,17 +33,20 @@
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
+user_id references user
+parent_note_id references notes
 
 ## `likes` 
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
-| `user_id`  | string | not null, indexed  |
-| `post_id` | integer | not null | 
+| `liker_id`  | string | not null, indexed  |
+| `postliked_id` | integer | not null | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
-
+liker_id references user
+postliked_id references notes
 
 
 
