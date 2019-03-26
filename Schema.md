@@ -15,21 +15,21 @@
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
-| `audio_url`  | string | not null  |
-| `image_url`  | string | not null  |
+| `audio_url`  | string | optional  | 
+| `image_url`  | string | optional  | 
 | `author_id`  | string | not null, indexed |
 | `body` | string | optional | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
 
-## `comments` 
+## `notes` 
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
 | `body`  | string | not null  |
 | `user_id`  | string | not null, indexed  |
-| `parent_comment_id` | integer | optional | 
+| `parent_note_id` | integer | optional | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
