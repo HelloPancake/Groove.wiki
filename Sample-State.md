@@ -1,6 +1,7 @@
+```javascript
 {
- ##  entities: {
-##     users: {
+ entities: {
+    users: {
       1: {
         id: 1,
         username: 'Jack',
@@ -11,7 +12,7 @@
         profilePicUrl: 'image.com',
       },
     },
- ##    posts: {
+       posts: {
       7: {
         id: #,
         authorId: #, 
@@ -19,7 +20,7 @@
         likedIds: [...],
         commentIds: [...],
       },
-##     comments: {
+       comments: {
       10: {
         id: #,
         postId: #,
@@ -28,3 +29,4 @@
       },
     },
   },
+```
