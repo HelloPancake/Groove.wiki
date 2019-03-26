@@ -14,3 +14,5 @@ comment and like counter will be visible below posts
 users can follow other users
 four tiered landing page with animations
 ## 7. Production README (04/04/2019, 0.5 days)
+
+Bonus: four tier landing page styling
