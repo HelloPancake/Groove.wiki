@@ -47,6 +47,7 @@ parent_note_id references notes
 | `updated_at`	  | datetime | not null |
 
 liker_id references user
+
 postliked_id references notes
 
 
