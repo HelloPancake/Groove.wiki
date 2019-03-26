@@ -17,12 +17,12 @@
 | `id`   | integer  | not null, primary key |
 | `audio_url`  | string |  | 
 | `image_url`  | string |  | 
-| `author_id`  | string | not null, indexed |
+| `user_id`  | string | not null, indexed |
 | `body` | string | | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
 
-author_id references user
+user_id references user
 
 ## `notes` 
 | column name  | data type | details  | 
