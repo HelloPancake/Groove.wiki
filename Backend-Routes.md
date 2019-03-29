@@ -8,6 +8,7 @@
 
 
 ## Posts
+    * GET /api/posts returns all Posts
     * GET /api/posts/:post_id returns a specific post
     * POST /api/posts create post
     * PATCH /api/posts/:id edit post
