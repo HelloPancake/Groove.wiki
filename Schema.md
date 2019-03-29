@@ -17,7 +17,7 @@
 | `id`   | integer  | not null, primary key |
 | `audio_url`  | string |  | 
 | `image_url`  | string |  | 
-| `user_id`  | string | not null, indexed |
+| `user_id`  | integer | not null, indexed |
 | `body` | string | | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
@@ -29,7 +29,7 @@ user_id references users
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
 | `body`  | string | not null  |
-| `user_id`  | string | not null, indexed  |
+| `user_id`  | integer | not null, indexed  |
 | `parent_note_id` | integer | optional | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
@@ -42,7 +42,7 @@ parent_note_id references notes
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
-| `user_id`  | string | not null, indexed  |
+| `user_id`  | integer | not null, indexed  |
 | `post_id` | integer | not null, indexed | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
@@ -55,7 +55,7 @@ post_id references notes
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
-| `follower_id`  | string | not null, indexed  |
+| `follower_id`  | integer | not null, indexed  |
 | `followee_id` | integer | not null, indexed | 
 | `created_at`	  | datetime | not null |
 | `updated_at`	  | datetime | not null |
